@@ -1,1 +1,1 @@
-[[http://image.js]]
+[[file://image.png]]
